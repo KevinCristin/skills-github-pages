@@ -1,3 +1,3 @@
 ---
-title: my first homepage
+title: Debajo Titulo y Arriba IZQ
 ---
